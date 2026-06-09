@@ -116,8 +116,8 @@ body{font-family:'Be Vietnam Pro',sans-serif;background:var(--bg);color:var(--in
 
 <div id="quiz">
   <div class="prog-wrap">
-    <div class="prog-nums" id="prog-nums">Câu 1 / 8</div>
-    <div class="prog-track"><div class="prog-fill" id="prog-fill" style="width:12.5%"></div></div>
+    <div class="prog-nums" id="prog-nums">Câu 1 / 9</div>
+    <div class="prog-track"><div class="prog-fill" id="prog-fill" style="width:11.1%"></div></div>
   </div>
   <div id="q-stage"></div>
 </div>
@@ -205,13 +205,12 @@ const QS = [
   {
     id:'q6', type:'radio',
     tag:'Câu 6',
-    text:'Em muốn nâng cấp lên gói "Tìm hiểu độc quyền" không?',
-    sub:'Chỉ cần 1 cú click thôi ✨',
+    text:'Chúng ta đã khá thân... vậy em nghĩ mình đang ở đâu rồi? 👀',
+    sub:'Câu này hơi thật đấy, trả lời thật nha 😶',
     opts:[
-      {v:'Có thể cân nhắc'},
-      {v:'Đang xem xét thêm'},
-      {v:'Muốn tìm hiểu thêm thông tin'},
-      {v:'Đồng ý luôn khỏi cần hỏi', badge:'💕 best choice'},
+      {v:'Nghiêm túc rồi, chỉ chờ một người lên tiếng', badge:'💗 gần rồi'},
+      {v:'Sẵn sàng công khai nếu được hỏi đúng cách', badge:'✨ hint đó'},
+      {v:'__other__', label:'Câu trả lời khác (ghi thật nha)'},
     ],
   },
   {
@@ -229,6 +228,13 @@ const QS = [
   {
     id:'q8', type:'textarea',
     tag:'Câu 8',
+    text:'Vài điểm chưa tốt của anh cần cải thiện là gì? 🙈',
+    sub:'Cứ thật lòng nha, anh không giận đâu 😅',
+    placeholder:'Ví dụ: hay quên, ít chủ động, nhắn tin chậm...',
+  },
+  {
+    id:'q9', type:'textarea',
+    tag:'Câu 9',
     text:'Ý kiến đóng góp thêm',
     sub:'Bất kỳ điều gì em muốn nói với bên dịch vụ (không bắt buộc)',
     placeholder:'Nhập cảm nhận của em tại đây...',
